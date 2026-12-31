@@ -4,7 +4,9 @@
 
 ## 下载
 
-打开 [最新发行版](https://github.com/m0NEBONG/dh116-teacher/releases/latest)，在 **Assets** 中下载 `DH116-Teacher-1.0.0-Win64-Setup.exe`。安装程序自带运行环境，无需安装 Git、Python 或 Anaconda。
+**[下载 Windows 64 位安装包（v1.0.0，107.7 MiB）](https://github.com/m0NEBONG/dh116-teacher/releases/download/v1.0.0/DH116-Teacher-1.0.0-Win64-Setup.exe)**　·　[发行说明](https://github.com/m0NEBONG/dh116-teacher/releases/tag/v1.0.0)　·　[SHA-256 校验文件](https://github.com/m0NEBONG/dh116-teacher/releases/download/v1.0.0/SHA256SUMS.txt)
+
+下载完成后，双击 `DH116-Teacher-1.0.0-Win64-Setup.exe`，选择「安装」。安装程序自带运行环境，无需下载仓库 ZIP，也不用安装 Git、Python 或 Anaconda。
 
 - 安装前请核对来源和发行页提供的 SHA-256。安装程序未做代码签名，请遵守所在单位的安装要求。
 - 安装仅对当前 Windows 用户生效。安装完成后，从桌面或开始菜单打开 **DH116 机器人操作台（教师版）**。
